@@ -1,0 +1,45 @@
+
+services:
+  shard1:
+    image: postgres:16-alpine
+    container_name: warungkita-shard1
+    environment:
+      POSTGRES_USER: warung
+      POSTGRES_PASSWORD: warung123
+      POSTGRES_DB: warungkita
+    ports:
+      - "5433:5432"
+    volumes:
+      - shard1_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  shard2:
+    image: postgres:16-alpine
+    container_name: warungkita-shard2
+    environment:
+      POSTGRES_USER: warung
+      POSTGRES_PASSWORD: warung123
+      POSTGRES_DB: warungkita
+    ports:
+      - "5434:5432"
+    volumes:
+      - shard2_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  shard3:
+    image: postgres:16-alpine
+    container_name: warungkita-shard3
+    environment:
+      POSTGRES_USER: warung
+      POSTGRES_PASSWORD: warung123
+      POSTGRES_DB: warungkita
+    ports:
+      - "5435:5432"
+    volumes:
+      - shard3_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  shard1_data:
+  shard2_data:
+  shard3_data:

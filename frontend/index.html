@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WarungKita - Belanja Segar Setiap Hari</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container py-2">
+        <a class="navbar-brand fw-bold" href="#">
+            <span class="brand-icon">🥬</span> Warung<span>Kita.</span>
+        </a>
+
+        <div class="search-box mx-lg-5 flex-grow-1">
+            <span>⌕</span>
+            <input type="text" id="searchInput" placeholder="Cari sayuran, buah, dan kebutuhan dapur...">
+        </div>
+
+        <button class="cart-button" onclick="lihatKeranjang()">
+            🛒 <span>Keranjang</span>
+            <b id="cartCount">0</b>
+        </button>
+    </div>
+</nav>
+
+<section class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-label">🥦 BELANJA SEGAR SETIAP HARI</span>
+                <h1>Kebutuhan Dapur<br>Jadi Lebih <span>Mudah!</span></h1>
+                <p>Sayuran segar dan kebutuhan harian tersedia untuk melengkapi dapurmu.</p>
+                <a href="#produk" class="hero-button">Mulai Belanja →</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800" alt="Sayuran segar">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container category-section">
+    <div class="section-heading">
+        <div>
+            <span class="small-title">PILIHAN BELANJA</span>
+            <h2>Kategori Produk</h2>
+        </div>
+    </div>
+
+    <div class="category-grid">
+        <div class="category-item"><span>🥬</span><p>Sayuran</p></div>
+        <div class="category-item"><span>🌶️</span><p>Bumbu Dapur</p></div>
+        <div class="category-item"><span>🍚</span><p>Bahan Pokok</p></div>
+        <div class="category-item"><span>🍘</span><p>Makanan Ringan</p></div>
+    </div>
+</section>
+
+<section class="container product-section" id="produk">
+    <div class="section-heading">
+        <div>
+            <span class="small-title">BELANJA SEKARANG</span>
+            <h2>Produk Pilihan</h2>
+            <p>Temukan kebutuhan harian favoritmu.</p>
+        </div>
+
+        <span id="totalProduk" class="product-total">Memuat produk...</span>
+    </div>
+
+    <div id="daftarProduk" class="row g-4">
+        <div class="col-12 text-center py-5">Memuat produk...</div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <h4>🥬 WarungKita.</h4>
+        <p>Belanja kebutuhan harian jadi lebih mudah.</p>
+        <small>© 2026 WarungKita. Distributed Database E-Commerce.</small>
+    </div>
+</footer>
+
+<!-- Bootstrap JavaScript: wajib dimuat sebelum app.js -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JavaScript aplikasi WarungKita -->
+<script src="app.js"></script>
+
+</body>
+</html>
